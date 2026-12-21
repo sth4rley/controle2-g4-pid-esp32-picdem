@@ -1,0 +1,5 @@
+pyserial
+matplotlib
+scipy
+control==0.10.2
+gradio

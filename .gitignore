@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+python/.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Midia local (videos de demonstracao e fotos de bancada)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+
+# PNGs intermediarios dentro de python/dados/ (figuras finais ficam em python/figuras/*.png)
+python/dados/*.png
+
+# Matplotlib / caches
+.matplotlib/
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# OS / Editor / Temporarios
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.swp
+*.swo
+.vscode/
+.idea/
