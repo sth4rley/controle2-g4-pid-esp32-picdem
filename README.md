@@ -15,6 +15,14 @@ O vídeo mostra a montagem da bancada, as mudanças de referência e a resposta 
 
 ---
 
+## Relatório técnico
+
+[![Capa do relatório do Grupo G4](docs/capa-relatorio.png)](Relat%C3%B3rio%20Projeto%20Controles%202%20Grupo%20G4.pdf)
+
+**[Abrir relatório completo em PDF](Relat%C3%B3rio%20Projeto%20Controles%202%20Grupo%20G4.pdf)**
+
+---
+
 ## Estrutura do Repositório
 
 ```text
