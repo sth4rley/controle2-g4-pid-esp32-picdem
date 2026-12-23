@@ -3,6 +3,17 @@
 **Modalidade A:** Planta Física Real (Motor DC com escovas + placa Microchip PICDEM Mechatronics + sensor óptico `J7`)  
 **Caminho 2:** Sintonia Empírica de PID e Discretização em Tempo Real no ESP32 (`T_s = 0,02 s` / `50 Hz`)
 
+
+---
+
+## Demonstração em vídeo
+
+**[▶ Assistir à demonstração no Google Drive](https://drive.google.com/file/d/1f5rfC9pT4JuTmCDu8-UTezTDu9_NJWRF/view?usp=sharing)**
+
+O vídeo mostra a montagem da bancada, as mudanças de referência e a resposta do motor à frenagem manual. Clique no gráfico para assistir.
+
+[![Demonstração do projeto](python/figuras/08_perturbacao_antiwindup.png)](https://drive.google.com/file/d/1f5rfC9pT4JuTmCDu8-UTezTDu9_NJWRF/view?usp=sharing)
+
 ---
 
 ## Estrutura do Repositório
